@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # dsh-skill-godot-ai
 
-[中文](README.md) | English
+[Türkçe](README.md) | English
 
 ## Summary
 
